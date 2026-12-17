@@ -33,4 +33,4 @@ The script runs small scoring tests. To evaluate aligned lists of local referenc
 - The original run used Transformers 4.57.1 with greedy decoding, one beam, no timestamps and a maximum length of 448 tokens. The language token mapping was specific to the saved checkpoint. I checked the decoder prefix during inference.
 - Source: Week 4 independent evaluation, 25 October 2026. The aggregate CSV preserves the two test rows from the saved report.
 
-This private project covers scoring and aggregate verification. Repeating inference requires the original fine-tuned checkpoint, processor and authorized access to the datasets. Audio, transcripts, predictions, Drive identifiers and model files stay outside this repository.
+This project covers scoring and aggregate verification. Repeating inference requires the original fine-tuned checkpoint, processor and authorized access to the datasets. Audio, transcripts, predictions, Drive identifiers and model files stay outside this repository.
