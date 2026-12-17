@@ -1,0 +1,3 @@
+wer_percent,cer_percent,raw_wer_percent,raw_cer_percent,substitutions,deletions,insertions,reference_words,blank_normalized_references,dataset,split,clips,hours,partial,elapsed_seconds,tag
+29.419968824349823,8.424098616818103,35.59767003035524,9.51479991337748,2503,331,752,12189,0,waxal,test,502,2.87521,False,470.73149375099996,waxal_test
+52.562286476126985,13.609586289998662,53.175601980031885,13.783376999832766,5019,650,639,12001,0,fleurs,test,705,3.2285666666666666,False,526.0799273810001,fleurs_test

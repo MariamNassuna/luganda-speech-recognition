@@ -1,0 +1,8 @@
+# Only track the reviewed project files.
+*
+!/.gitignore
+!/README.md
+!/metrics.csv
+!/score.py
+!/requirements.txt
+!/verify.py
